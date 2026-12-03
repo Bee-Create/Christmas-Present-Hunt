@@ -10,6 +10,10 @@ h2 {
     color: #ff4444;
 }
 
+.instruct {
+    margin-bottom: 5px;
+}
+
 .grid {
     width: 330px;
     margin: 20px auto;
